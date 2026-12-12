@@ -1,0 +1,51 @@
+/* Cristian Villarreal 12/10/26*/
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #b8c4d0 0%, #7897b4 100%);
+    background-attachment: fixed;
+    color: #2b313e;
+    text-align: center;
+}
+
+img {
+    width: 450px;
+    height: 450px;
+    border-radius: 25px;
+    box-shadow: 0px 1px 8px 0px #2b313e;
+}
+
+button {
+    padding: 10px;
+    margin: 15px;
+    cursor: pointer;
+    border-radius: 25px;
+    background: #c7d9ea;
+    box-shadow: 0px 1px 8px 0px #2b313e;
+    font-size: 16px;
+    font-weight: bold;
+    width: 100px;
+    color: #143d29;
+}
+h1 {
+    font-size: 45px;
+}
+
+p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #6e3b00;
+    margin: auto;
+}
+
+/*
+************************************** READ ME ****************************************
+
+
+I wanted a calm and neutral background and feel for the site, so I went with a gradient 
+blue/gray background. I am a fan of soccer and enjoy watching the UEFA Champions League. 
+I took a screenshot the official match ball and used a color picker/dropper tool on the 
+ball to get my color palette. I also searched for good contrasting accent colors for the 
+artist name and button font color
+
+***************************************************************************************
+*/
